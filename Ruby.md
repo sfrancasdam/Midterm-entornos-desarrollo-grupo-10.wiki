@@ -29,6 +29,15 @@ Visual Studio Code es de Vs code y es gratuito, se recomienda las extensiones pa
 
 El framework mas popular es Ruby on Rails, ideal para aplicaciones comerciales y rápidas de crear gracias a su enfoque en la productividad y la convención sobre configuración. Tambien encontramos Sinatra que es un microframework conocido por su extrema ligereza, ideal para aplicaciones más pequeñas o microservicios que no necesitan la complejidad de Rails.
 
+-Enlaces Externos:
+https://es.wikipedia.org/wiki/Ruby
+https://www.ruby-lang.org/es/
+Y Google.
+
+
+
+
+
 
 
 
