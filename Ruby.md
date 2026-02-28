@@ -1,4 +1,4 @@
-Una pequeña Wiki sobre un lenguaje de programación por Sergi f.
+Una pequeña Wiki sobre un lenguaje de programación por Sergi F.
 
 -Historia:
 
